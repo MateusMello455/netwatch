@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetWatch – Monitoramento DevOps</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <span class="logo-icon">◉</span>
+      <div>
+        <h1>NetWatch</h1>
+        <p class="subtitle">Monitoramento para DevOps</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <span id="last-update">—</span>
+      <button id="btn-refresh" title="Atualizar agora">↻ Atualizar</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Visão consolidada -->
+    <section id="overview">
+      <h2>Visão Geral</h2>
+      <div class="cards" id="service-cards">
+        <!-- cards preenchidos via JS -->
+      </div>
+    </section>
+
+    <!-- Alertas recentes -->
+    <section id="alerts-section">
+      <h2>Alertas recentes</h2>
+      <div id="alerts-list" class="alerts-box">
+        <p class="empty">Nenhum alerta ainda.</p>
+      </div>
+    </section>
+
+    <!-- Detalhe do serviço -->
+    <section id="detail" class="hidden">
+      <div class="detail-header">
+        <button id="btn-back">← Voltar</button>
+        <h2 id="detail-title">Serviço</h2>
+      </div>
+      <div class="detail-grid">
+        <div class="chart-box">
+          <canvas id="detail-chart"></canvas>
+        </div>
+        <div class="metrics-table-box">
+          <h3>Valores atuais</h3>
+          <table id="metrics-table">
+            <thead>
+              <tr><th>Métrica</th><th>Valor</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>NetWatch · Mateus Nascimento de Mello · Matrícula 25101250 · IDP 2025</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
